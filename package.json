@@ -1,0 +1,12 @@
+{
+  "description": "Display the server's egress IP, geo and uptime",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "index.js",
+  "name": "egress-ip",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "version": "1.0.0"
+}
